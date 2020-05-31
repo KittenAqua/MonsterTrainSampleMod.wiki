@@ -60,6 +60,7 @@ UI Changes
 - Arrows for selecting alternate Champions for each clan at start of run
 - UI options for modifying start of run settings on the run start screen
 - Ability for cards to target multi-floors or entire train (if not already possible?)
+- Potions UI for displaying and using them
 
 Dev Console
 - Add cards to Hand/Deck
