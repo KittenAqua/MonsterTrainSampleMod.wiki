@@ -1,5 +1,5 @@
 == API Mods ==
-=== MonsterCat ===
+=== BaseMod ===
 Under construction!
 
 Monster Train mod which provides a modding API (and maybe a dev console).
