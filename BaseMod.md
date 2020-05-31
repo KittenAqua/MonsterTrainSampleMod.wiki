@@ -37,7 +37,7 @@ Hooks
 - MaxHP Change
 - Post-Use of map objects (heal, shop, etc)
 - Potion use
-- Powers modified (buffs/statues applied anywhere)
+- Powers modified (buffs/statuses applied anywhere)
 - Re-roll in shop
 - Remove card from deck
 - Run end
