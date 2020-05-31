@@ -66,7 +66,7 @@ Note that the annotations on classes in the sample project are meaningful; if yo
 Currently it seems as though [Harmony](https://harmony.pardeike.net/index.html) will be the centerpiece of the modding scene. You can reference the documentation for it [here](https://harmony.pardeike.net/articles/intro.html). Note that Harmony is included with BepInEx; there is no need to download it yourself.
 
 Harmony allows you to inject code just about anywhere in the Monster Train codebase. The best way to find where you want to inject code is by decompiling the Assembly-CSharp.dll in MonsterTrain_Data/Managed and looking through the codebase for the appropriate method. Popular tools for doing this:
+- [dotPeek](https://www.jetbrains.com/decompiler/) [Recommended]
 - [dnSpy](https://github.com/0xd4d/dnSpy/releases)
 - [ILSpy](https://github.com/icsharpcode/ILSpy/releases)
 - [Rider](https://www.jetbrains.com/rider/)
-- [dotPeek](https://www.jetbrains.com/decompiler/) [Recommended]
