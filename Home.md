@@ -69,4 +69,3 @@ Harmony allows you to inject code just about anywhere in the Monster Train codeb
 - [dotPeek](https://www.jetbrains.com/decompiler/) [Recommended]
 - [dnSpy](https://github.com/0xd4d/dnSpy/releases)
 - [ILSpy](https://github.com/icsharpcode/ILSpy/releases)
-- [Rider](https://www.jetbrains.com/rider/)
