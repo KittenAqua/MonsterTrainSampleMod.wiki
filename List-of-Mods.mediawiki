@@ -1,6 +1,6 @@
 == API Mods ==
 === BaseMod ===
-Under construction!
+Under construction, name pending!
 
 Monster Train mod which provides a modding API (and maybe a dev console).
 
