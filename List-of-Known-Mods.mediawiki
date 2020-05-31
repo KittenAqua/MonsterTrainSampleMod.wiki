@@ -5,12 +5,12 @@ Under construction!
 Monster Train mod which provides a modding API (and maybe a dev console).
 
 == General Mods ==
-=== Starting Gold Mod ===
+=== Moneybags ===
 https://github.com/adambennett/MT-StartingGoldMod/releases
 
 Allows you to start your runs with any amount of gold you wish.
 
-=== All or Nothing Mod  ===
+=== All or Nothing ===
 https://github.com/crazyjackel/AllOrNothing
 
 When you draft a card, you draft all three, have fun trying to win!
