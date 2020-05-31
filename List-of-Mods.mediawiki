@@ -15,7 +15,7 @@ https://github.com/adambennett/MT-StartingGoldMod/releases
 
 Allows you to start your runs with any amount of gold you wish.
 
-== External Tools (not mods) ==
+== External Tools ==
 === Conductor ===
 https://github.com/adambennett/MT-Conductor/releases
 
