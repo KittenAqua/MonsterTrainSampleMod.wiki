@@ -1,6 +1,8 @@
 == API Mods ==
-=== BaseMod ===
+=== Monster Train Modding API ===
 Under construction, name pending!
+
+https://github.com/KittenAqua/MonsterTrainModdingAPI
 
 Monster Train mod which provides a modding API (and maybe a dev console).
 
