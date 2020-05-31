@@ -4,7 +4,7 @@ Under construction, name pending!
 
 https://github.com/KittenAqua/MonsterTrainModdingAPI
 
-Monster Train mod which provides a modding API (and maybe a dev console).
+Modding API. Will eventually provide much more functionality than it does. Currently supports addition of custom cards.
 
 == General Mods ==
 === All or Nothing ===
