@@ -54,8 +54,10 @@ In BepInEx/core:
 In MonsterTrain_Data/Managed:
 ```	
 - Assembly-CSharp.dll
-- UnityEngine.dll
+- Unity.Addressables.dll
+- UnityEngine.AssetBundleModule.dll
 - UnityEngine.CoreModule.dll
+- UnityEngine.dll
 - UnityEngine.UI.dll
 ```
 
