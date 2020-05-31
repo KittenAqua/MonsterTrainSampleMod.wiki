@@ -19,4 +19,4 @@ Allows you to start your runs with any amount of gold you wish.
 === Conductor ===
 https://github.com/adambennett/MT-Conductor/releases
 
-Still under construction! A mod manager to make installing, updating and configuring mods simple.
+Still under construction! A mod manager used to make installing, updating and configuring mods for Monster Train simple and easy.
