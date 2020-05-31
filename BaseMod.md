@@ -3,6 +3,7 @@
 Adding Game Objects
 - Cards
 - Clans
+- Buffs & Effects
 - Keywords
 - Artifacts
 - Enemies/Bosses
