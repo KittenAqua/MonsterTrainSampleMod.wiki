@@ -6,7 +6,7 @@ Monster Train mod which provides a modding API (and maybe a dev console).
 
 == General Mods ==
 === All or Nothing ===
-https://github.com/crazyjackel/AllOrNothing
+https://github.com/crazyjackel/AllOrNothing/blob/master/AllOrNothing.dll
 
 When you draft a card, you draft all three, have fun trying to win!
 
