@@ -14,3 +14,9 @@ When you draft a card, you draft all three, have fun trying to win!
 https://github.com/adambennett/MT-StartingGoldMod/releases
 
 Allows you to start your runs with any amount of gold you wish.
+
+== External Tools (not mods) ==
+=== Conductor ===
+https://github.com/adambennett/MT-Conductor/releases
+
+Still under construction! A mod manager to make installing, updating and configuring mods simple.
