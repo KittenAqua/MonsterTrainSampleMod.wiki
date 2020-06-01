@@ -4,11 +4,11 @@
 - [MonsterTrainModdingAPI](https://github.com/KittenAqua/MonsterTrainModdingAPI/wiki)
 
 ## IDEs
-- [Rider](https://www.jetbrains.com/rider/)
 - [Visual Studio](https://visualstudio.microsoft.com/)
+- [Rider](https://www.jetbrains.com/rider/)
 - [Resharper](https://www.jetbrains.com/resharper/)
 
-Used for writing, creating and debugging your own plugins.
+Used for writing, creating and debugging your own plugins. Unless you have a JetBrains license or a lot of money, Visual Studio is recommended. If you have a JetBrains license, Rider is recommended over Resharper. Resharper requires an installation of Visual Studio to run.
 
 ## Modloader
 - [BepInEx](https://github.com/BepInEx/BepInEx/releases)
