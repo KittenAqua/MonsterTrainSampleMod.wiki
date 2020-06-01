@@ -26,3 +26,8 @@ Allows you to decompile Monster Train's source code into C#. dotPeek is recommen
 - [MonsterTrainModdingAPI](https://github.com/KittenAqua/MonsterTrainModdingAPI/releases)
 
 An in-development API that will simplify the environment for modding monster train by providing hooks into base game behavior.
+
+## Other Tools
+- [AssetStudio](https://github.com/Perfare/AssetStudio/releases)
+
+Used to extract, browse and export Unity assets from Monster Train.
