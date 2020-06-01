@@ -2,7 +2,7 @@
 === Monster Train Modding API ===
 Under construction, name pending!
 
-https://github.com/KittenAqua/MonsterTrainModdingAPI
+https://github.com/KittenAqua/MonsterTrainModdingAPI/releases
 
 Modding API. Will eventually provide much more functionality than it does. Currently supports addition of custom cards.
 
