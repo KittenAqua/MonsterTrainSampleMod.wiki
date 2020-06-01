@@ -1,3 +1,8 @@
+## Documentation
+- [Harmony](https://harmony.pardeike.net/articles/intro.html)
+- [BepInEx](https://bepinex.github.io/bepinex_docs/master/)
+- [MonsterTrainModdingAPI](https://github.com/KittenAqua/MonsterTrainModdingAPI/wiki)
+
 ## IDEs
 - [Rider](https://www.jetbrains.com/rider/)
 - [Visual Studio](https://visualstudio.microsoft.com/)
