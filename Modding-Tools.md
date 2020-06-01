@@ -1,5 +1,3 @@
-A Modder is only good as their tools and these are yours
-
 ## IDEs
 - [Rider](https://www.jetbrains.com/rider/)
 - [Visual Studio](https://visualstudio.microsoft.com/)
