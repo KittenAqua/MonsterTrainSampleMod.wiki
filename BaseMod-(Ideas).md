@@ -1,6 +1,6 @@
 ## MT-BaseMod Tentative Specifications
 
-Adding Game Objects
+Adding Custom Game Objects
 - Cards
 - Clans
 - Buffs & Effects
@@ -8,6 +8,8 @@ Adding Game Objects
 - Artifacts
 - Enemies/Bosses
 - Units/Champions
+- Map Nodes
+- Map Areas (Rings)
 
 New Game Objects
 - Potions
