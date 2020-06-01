@@ -1,13 +1,25 @@
-A Modder is only good as their tools and these are yours:
+A Modder is only good as their tools and these are yours
 
-Visual Studio -- The Premiere Code Editor, allows the easy creation of Coding projects and Debugging Syntax
+## IDEs
+- [Rider](https://www.jetbrains.com/rider/)
+- [Visual Studio](https://visualstudio.microsoft.com/)
+- [Resharper](https://www.jetbrains.com/resharper/)
 
-Harmony -- Harmony is a runtime code editor or patcher, it allows us modders to add things to various functions that the game uses.
+Used for writing, creating and debugging your own plugins.
 
-BepInEx -- BepInEx is another patcher designed to work Harmony to get your code into the game. BepInEx provides many useful tools for debugging such as the premium console. BepInEx and Harmony not only work for Monster Train but many other Unity Mods.
+## Modloader
+- [BepInEx](https://github.com/BepInEx/BepInEx/releases)
 
-DNSpy -- DNSpy allows you to take a look inside the code of Monster Train, JetBrains Rider also works. Use DNSpy to get information to align and debug your code.
+Used to sideload plugins, API's, patchers and other custom code alongside Monster Train. Needs to be installed to play or write mods. Comes pre-packaged with Harmony, which is used for runtime patching.
 
-Unity Engine 18.4 -- While not all mods need to use Unity if you want assets in your mod, get used to AssetBundles, learning Unity Engine can also help with your code writing ability
+## Decompilers
+- [dotPeek](https://www.jetbrains.com/decompiler/)
+- [dnSpy](https://github.com/0xd4d/dnSpy/releases)
+- [ILSpy](https://github.com/icsharpcode/ILSpy/releases)
 
-MonsterTrainModdingAPI -- An indevelopment API that will simplify the enviroment for modding monster train.
+Allows you to decompile Monster Train's source code into C#. dotPeek is recommended, as dnSpy and ILSpy can have some issues decompiling certain classes that contain a lot of lambdas and/or circular references.
+
+## Libraries
+- [MonsterTrainModdingAPI](https://github.com/KittenAqua/MonsterTrainModdingAPI/releases)
+
+An in-development API that will simplify the environment for modding monster train by providing hooks into base game behavior.
