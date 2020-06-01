@@ -5,7 +5,8 @@ Step 2: Import your assets into Unity by right clicking the asset Folder and pre
 Step 3: Select an Asset and go to the bottom right of the screen, there should be two dropdowns, edit the first to have the name of whatever you want your assetBundle to be named
 
 Step 4: Create a Unity Script with the following in it:
-```public class AssetBundler : MonoBehaviour
+```
+public class AssetBundler : MonoBehaviour
 {
     [MenuItem("Assets/Build AssetBundles")]
     static void BuildAllAssetBundles()
@@ -19,7 +20,8 @@ Step 4: Create a Unity Script with the following in it:
                                         BuildAssetBundleOptions.None,
                                         BuildTarget.StandaloneWindows);
     }
-}```
+}
+```
 
 Step 5: if you are ready to bundle, go to the Asset Drop down at the top of the screen and click the option that says "Build AssetBundles"
 
