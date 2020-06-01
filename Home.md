@@ -5,7 +5,7 @@ Welcome to Monster Train modding!
 To install and play modded content in Monster Train, you will need to first install [BepInEx](https://github.com/BepInEx/BepInEx/releases), which allows mods (known as plugins) to load with the game.
 
 1. On the releases page of the BepInEx repo, download either of the two zipped BepInEx folders, depending on what type of computer you have. If you don't know, you probably just want to download the x64 (64 bit) version. Either way, make sure you have the right file, or BepInEx will not install correctly.
-2.  Now you want to extract the contents of the zip file you downloaded into the Monster Train game directory. This can be found at this path:
+2.  Now you want to extract the contents of the zip file you downloaded into the Monster Train game directory. By default, this can be found at the path below, or you can find the exact path to the game's directory through the game properties menu in Steam.
 ```
 C:\Program Files (x86)\Steam\steamapps\common\Monster Train
 ```
